@@ -1,0 +1,16 @@
+name: 'pokemon_project'
+version: '1.0.0'
+
+profile: 'pokemon_project'
+
+model-paths: ["models"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  pokemon_project:
+    staging:
+      +materialized: view

@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: stg_pokemon
+
+    description: "Cleaned staging model for Pokemon data"
+
+    columns:
+
+      - name: id
+        description: "Pokemon unique identifier"
+
+        tests:
+          - unique
+          - not_null
+
+      - name: name
+        description: "Pokemon name"
+
+        tests:
+          - not_null
+
+      - name: hp
+        description: "Pokemon health points"
+
+        tests:
+          - not_null

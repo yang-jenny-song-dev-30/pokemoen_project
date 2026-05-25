@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: pokemon_source
+
+    database: postgres
+    schema: public
+
+    tables:
+      - name: pokemon_raw
